@@ -1,0 +1,4 @@
+# avboot bagimliliklari
+# libimobiledevice-utils (irecovery, idevicerestore)
+# python3-tk (Tkinter)
+# libusb-1.0-0-dev (gaster derlemek icin)
